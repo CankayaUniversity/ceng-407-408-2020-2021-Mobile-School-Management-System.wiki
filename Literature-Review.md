@@ -32,7 +32,7 @@ When developing Mobile applications,languages such as Flutter, Kotlin, Swift, an
 
 Flutter is a mobile application SDK that includes framework, widgets and other tools, providing developers with application enhancements for the Android and iOS platform. Developed by Google, Flutter is open source and available for free to all developers and designers.
 
-Using Flutter, developers can save the cost and time of developing and delivering cross-platform mobile applications that target both platforms. Interface designers, on the other hand, can develop more successful application designs that adapt to the world of Android and IOS using Flutter. So Flutter is a native application structure that we just mentioned and is slightly newer than other languages supported by Google.[1]
+Using Flutter, developers can save the cost and time of developing and delivering cross-platform mobile applications that target both platforms. Interface designers, on the other hand, can develop more successful application designs that adapt to the world of Android and IOS using Flutter. So Flutter is a native application structure that we just mentioned and is slightly newer than other languages supported by Google. [1]
 
 ### 2.4) Visual Code
 
@@ -44,7 +44,7 @@ Visual Studio Code is an IDE developed by Microsoft and is used on platforms suc
 
 ### 1)EduPage
 
-EduPage is a cloud based school management system fully integrated with our world leading scheduling software. Good timetable is crucial for most of the school tasks - from curriculum inputting, attendance tracking, room booking, assigning homework up to e-learning. Since the timetable changes daily, the seamless integration with other school's processes is vital. EduPage provides many features, you can use just some of them, but the true power of synergy shines once you start using more of them or ideally all.[2]
+Edupage is a school management system integrated with the world's most known planning software. Edupage offers many features such as entering curriculum, tracking attendance, room booking, assigning homework. Integrations with other school processes are very important as the program changes daily.
 
 # 4)Conclusion
 There are not many applications that handle school management like our project.In today's world the schools usually send information via Sms or E-mail services. These services are generally One-way. This means they are usually about an announcement and don't require any response from the receiver side. This makes the sender side wondering if the receiver even received that message or if they agree about what the message presents. Our goal is to create the bridge between the school's management and the end users just like teacher, student, parent. Users will be able to get every information they need from this mobile application. For example the parents will be able to check their child's attendance, exam notes, check news about the school or the class, get announcements, solve surveys about the school or the teacher, check their child's syllabus etc.
@@ -56,4 +56,4 @@ There are not many applications that handle school management like our project.I
 
 [1] https://www.sanalkasif.com/mobil-programlama-icin-hangi-dili-secmelisiniz/
 
-[2] https://www.edupage.org/
+
