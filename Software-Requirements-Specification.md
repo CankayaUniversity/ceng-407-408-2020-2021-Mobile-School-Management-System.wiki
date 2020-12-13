@@ -123,7 +123,7 @@ Student_Feedback Function
 
 
 
-
+![student](https://raw.githubusercontent.com/CankayaUniversity/ceng-407-408-2020-2021-Mobile-School-Management-System/main/STUDENT.jpg)
 
 
 
@@ -148,7 +148,7 @@ Teacher_ Announcements Function
 Teacher_News Function
 
 
-
+![teacher](https://raw.githubusercontent.com/CankayaUniversity/ceng-407-408-2020-2021-Mobile-School-Management-System/main/TEACHER.jpg)
 
 
 ## 2.2.3 Parent Functions
@@ -175,7 +175,7 @@ Parent_News Function
 
 
 
-
+![parent](https://raw.githubusercontent.com/CankayaUniversity/ceng-407-408-2020-2021-Mobile-School-Management-System/main/PARENT.jpg)
 
 
 
@@ -203,7 +203,7 @@ SchoolManager_Feedback Function
 
 
 
-
+![schoolmanager](https://raw.githubusercontent.com/CankayaUniversity/ceng-407-408-2020-2021-Mobile-School-Management-System/main/SCHOOLMANAGEMENT.jpg)
 
 
 ## 2.2.5 School IT Management Functions  
@@ -249,7 +249,7 @@ SchoolITMan_Settings Function
 
 
 
-
+![school_it_management](https://raw.githubusercontent.com/CankayaUniversity/ceng-407-408-2020-2021-Mobile-School-Management-System/main/SCHOOLITMANAGER.jpg)
  
  
  
