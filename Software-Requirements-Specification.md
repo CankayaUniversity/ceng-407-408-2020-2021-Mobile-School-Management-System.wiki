@@ -2,7 +2,9 @@ _**Software Requirements Specifications**_
  _**for**_
  _**MOBILE SCHOOL MANAGEMENT SYSTEM**_
   _**(MSMS)**_
-
+# 
+**You can access PDF file through this link :** [MSMS-SRS](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Mobile-School-Management-System/blob/main/MSMS-SRS.pdf)
+#
 # PREFACE
 
 This document contains the Software Requirements Specification (SRS) of Mobile School Management System (MSMS), which aims at a project that will bring Parents, Students, Teachers and Institution, System Administrator users together in a common system.
