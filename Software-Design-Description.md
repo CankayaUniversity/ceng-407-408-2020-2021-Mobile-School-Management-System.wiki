@@ -91,26 +91,45 @@ In designing this project, we had to make some basic assumptions about software 
 
 The database will be used to contain the data of students,parents, teachers, school management, system management, school IT  management, and will help to add new data or make changes to the data. More importantly our database will contribute to the functions that are defined for each user type to be used. Database is the cornerstone of our project that keeps all the necessary information in our system. We might call our architecture type the Repository Architecture Style.
 
+![software_arch](https://raw.githubusercontent.com/CankayaUniversity/ceng-407-408-2020-2021-Mobile-School-Management-System/main/Software%20Architecture.jpg)
+
 ##  3.2 Hardware Architecture
 
 We use the Client-Server model for our project. In the client-server architecture, when the client computer sends a request for data to the server through the internet, the server accepts the requested process and delivers the data packets requested back to the client.
+
+![hardware_arch](https://raw.githubusercontent.com/CankayaUniversity/ceng-407-408-2020-2021-Mobile-School-Management-System/main/hardware_arch.PNG)
 
 # 4. PROCESS DESIGN
 
 In a project, process management is the cornerstone of the project. We used the waterfall model as it is always more effective to progress step by step in our project and facilitates the process management. 
 
+![process_design](https://raw.githubusercontent.com/CankayaUniversity/ceng-407-408-2020-2021-Mobile-School-Management-System/main/process_design.PNG)
+
 ## 4.1 Use Cases
 
-## 4.2 Sequence Diagrams
+![use_case](https://raw.githubusercontent.com/CankayaUniversity/ceng-407-408-2020-2021-Mobile-School-Management-System/main/use_case.jpg)
 
+## 4.2 Sequence Diagrams
 ## 4.2.1 Student Diagram
+
+![student](https://raw.githubusercontent.com/CankayaUniversity/ceng-407-408-2020-2021-Mobile-School-Management-System/main/student_diagram.PNG)
 
 ## 4.2.2 Parent Diagram
 
+![parent](https://raw.githubusercontent.com/CankayaUniversity/ceng-407-408-2020-2021-Mobile-School-Management-System/main/parent_diagram.PNG)
+
 ## 4.2.3 Teacher Diagram
+
+![teacher](https://raw.githubusercontent.com/CankayaUniversity/ceng-407-408-2020-2021-Mobile-School-Management-System/main/teacher_diagram.PNG)
 
 ## 4.2.4 School Management Diagram
 
+![school_management](https://raw.githubusercontent.com/CankayaUniversity/ceng-407-408-2020-2021-Mobile-School-Management-System/main/school_manager_diagram.PNG)
+
 ## 4.2.5 School IT Manager / System Management ( Admin )
 
+![school_IT](https://raw.githubusercontent.com/CankayaUniversity/ceng-407-408-2020-2021-Mobile-School-Management-System/main/Manager_diagram.PNG)
+
 # 5. DATABASE DESIGN
+
+![database](https://raw.githubusercontent.com/CankayaUniversity/ceng-407-408-2020-2021-Mobile-School-Management-System/main/database.jpg)
