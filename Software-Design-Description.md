@@ -3,7 +3,7 @@ _**Software Design Description**_
  _**MOBILE SCHOOL MANAGEMENT SYSTEM**_
   _**(MSMS)**_
 # 
-You can access PDF file through this link : [MSMS-SDD](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Mobile-School-Management-System/blob/main/MSMS_SDD.pdf)
+You can access PDF file through this link : [MSMS-SDD](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Mobile-School-Management-System/blob/main/MSMS-SDD.pdf)
 #
 
 # Table Of Contents
