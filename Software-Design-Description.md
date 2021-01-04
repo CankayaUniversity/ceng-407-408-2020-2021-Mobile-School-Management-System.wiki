@@ -39,13 +39,8 @@ but school IT management and especially the system administrator will perform op
 
 ## 1.2 Scope 
 
-This complete SDD will contain the general definition and features of
-the project, design constraints, the overall system architecture and data
-architecture, a brief explanation about our current progress and schedule of
-the project. With the help of UML diagrams, design of the system and
-subsystems/modules will be explained visually in order to help the
-programmer to understand all information stated in this document correctly
-and easily.
+This SDD document contains general definitions and project features as content. It covers the architectural designs within the project and the content and design parts of these designs.these designs consist of process design, use case diagram, sequence diagram and database design. For those who study this content, project formation becomes more understandable and easy.
+
 
 ## 1.3 GLOSSARY
 
@@ -82,7 +77,7 @@ While developing the project, we have decided to use MSSQL for creating and main
 
  ## 2.3.1 Time
     
-Under the scope of CENG 407 courses, we have approximately one semester to finish our projects. In order to meet deadlines, we have to obey our schedule strictly. As we mentioned in our SRS document, we will be following the Waterfall Model. Since it is a step-by-step approach, it is a must to update requirements and solutions. According to the feedback we will take, we will improve the general design and process of our project. Thus, we are planning not to fall behind the schedule.
+Ceng 407 project we have exactly a period to finish the documentation. To advance in this project, we will adopt the waterfall model and advance the project. As this method progresses step by step, we will make every feedback we receive without going to the previous step, and thus we will complete the general design templates of our project.
 
   ## 2.3.2 Performance
        
