@@ -1,0 +1,1 @@
+[Click here to access the 407 Presentation.](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Mobile-School-Management-System/blob/main/MSMS-407-Presentation.pptx)
