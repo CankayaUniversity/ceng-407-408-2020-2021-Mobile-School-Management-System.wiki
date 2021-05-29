@@ -3,7 +3,7 @@ _**Project Report**_
  _**MOBILE SCHOOL MANAGEMENT SYSTEM**_
   _**(MSMS)**_
 # 
-You can access PDF file through this link : [Project_Report](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Mobile-School-Management-System/blob/main/MSMS-Project_Report.pdf)
+You can access PDF file through this link : [Project_Report](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Mobile-School-Management-System/blob/main/407%20Document/MSMS-Project_Report.pdf)
 #
 
 # Table Of Contents
@@ -204,7 +204,7 @@ Student_Feedback Function
 
 
 
-![student](https://raw.githubusercontent.com/CankayaUniversity/ceng-407-408-2020-2021-Mobile-School-Management-System/main/STUDENT.jpg)
+![student](https://raw.githubusercontent.com/CankayaUniversity/ceng-407-408-2020-2021-Mobile-School-Management-System/main/407%20Document/STUDENT.jpg)
 
 
 
@@ -229,7 +229,7 @@ Teacher_ Announcements Function
 Teacher_News Function
 
 
-![teacher](https://raw.githubusercontent.com/CankayaUniversity/ceng-407-408-2020-2021-Mobile-School-Management-System/main/TEACHER.jpg)
+![teacher](https://raw.githubusercontent.com/CankayaUniversity/ceng-407-408-2020-2021-Mobile-School-Management-System/main/407%20Document/STUDENT.jpg)
 
 
 ## 3.2.2.3 Parent Functions
@@ -256,7 +256,7 @@ Parent_News Function
 
 
 
-![parent](https://raw.githubusercontent.com/CankayaUniversity/ceng-407-408-2020-2021-Mobile-School-Management-System/main/PARENT.jpg)
+![parent](https://raw.githubusercontent.com/CankayaUniversity/ceng-407-408-2020-2021-Mobile-School-Management-System/main/407%20Document/PARENT.jpg)
 
 
 
@@ -284,7 +284,7 @@ SchoolManager_Feedback Function
 
 
 
-![schoolmanager](https://raw.githubusercontent.com/CankayaUniversity/ceng-407-408-2020-2021-Mobile-School-Management-System/main/SCHOOLMANAGEMENT.jpg)
+![schoolmanager](https://raw.githubusercontent.com/CankayaUniversity/ceng-407-408-2020-2021-Mobile-School-Management-System/main/407%20Document/SCHOOLMANAGEMENT.jpg)
 
 
 ## 3.2.2.5 School IT Management Functions  
@@ -330,7 +330,7 @@ SchoolITMan_Settings Function
 
 
 
-![school_it_management](https://raw.githubusercontent.com/CankayaUniversity/ceng-407-408-2020-2021-Mobile-School-Management-System/main/SCHOOLITMANAGER.jpg)
+![school_it_management](https://raw.githubusercontent.com/CankayaUniversity/ceng-407-408-2020-2021-Mobile-School-Management-System/main/407%20Document/SCHOOLITMANAGER.jpg)
  
  
  
