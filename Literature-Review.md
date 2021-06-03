@@ -28,13 +28,7 @@ Thanks to this system, it communicates interactively with students, parents and 
 
 When developing Mobile applications,languages such as Flutter, Kotlin, Swift, and React Native are mainly used.We will use the Flutter language in the mobile application that we will develop. Because this language will be the most ideal language option for our project, both because it provides a workable environment in two platforms (IOS & Android) and because it contains framework tools on this platform, since there will be a web part in our project too.
 
-### 2.3) Flutter
-
-Flutter is a mobile application SDK that includes framework, widgets and other tools, providing developers with application enhancements for the Android and iOS platform. Developed by Google, Flutter is open source and available for free to all developers and designers.
-
-Using Flutter, developers can save the cost and time of developing and delivering cross-platform mobile applications that target both platforms. Interface designers, on the other hand, can develop more successful application designs that adapt to the world of Android and IOS using Flutter. So Flutter is a native application structure that we just mentioned and is slightly newer than other languages supported by Google. [1]
-
-### 2.4) Visual Code
+### 2.3) Visual Code
 
 Visual Studio Code is an IDE developed by Microsoft and is used on platforms such as Windows, Linux and  macOs. Because we will use .NET in our project, using vs code when developing the project will be the IDE that we will most benefit from when developing the project.
 
