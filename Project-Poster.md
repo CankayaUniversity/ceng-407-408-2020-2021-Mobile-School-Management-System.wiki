@@ -1,0 +1,1 @@
+[You can access our Project Poster through this link.](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Mobile-School-Management-System/blob/main/408%20Document/MobileSchoolProc/MSMS-Project_Poster.pdf)
