@@ -1,0 +1,1 @@
+[You can access our 408 Project Powerpoint through this link.](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Mobile-School-Management-System/blob/main/408%20Document/MobileSchoolProc/MSMS-408-Presentation.pptx)
